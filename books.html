@@ -123,6 +123,15 @@
                 font-size: 0.9em;
             }
 
+            /* Keep links legible on the light tier backgrounds, including on hover. */
+            body:not(.dark-mode) .book-item a {
+                color: #176e60 !important;
+            }
+            .book-item a:hover,
+            .book-item a:focus-visible {
+                text-decoration: underline;
+            }
+
             /* DARK MODE OVERRIDES */
             .dark-mode .tier-row {
                 background-color: rgba(255, 255, 255, 0.02);
@@ -138,52 +147,52 @@
         <div class="tier-row">
             <div class="tier-label tier-a">S+</div>
             <div class="tier-content">
-				<span class="book-item"><em>Don Quijote de la Mancha</em> – Miguel de Cervantes</span>
-                <span class="book-item"><em>The Count of Monte Cristo</em> – Alexandre Dumas</span>
-                <span class="book-item"><em>The Lord of the Rings</em> – J.R.R. Tolkien</span>
+				<span class="book-item"><em><a href="https://www.goodreads.com/book/show/57401.Don_Quijote_de_la_Mancha" target="_blank" rel="noopener noreferrer">Don Quijote de la Mancha</a></em> – Miguel de Cervantes</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/7126.The_Count_of_Monte_Cristo" target="_blank" rel="noopener noreferrer">The Count of Monte Cristo</a></em> – Alexandre Dumas</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/33.The_Lord_of_the_Rings" target="_blank" rel="noopener noreferrer">The Lord of the Rings</a></em> – J.R.R. Tolkien</span>
             </div>
         </div>
 
         <div class="tier-row">
             <div class="tier-label tier-s">S</div>
             <div class="tier-content">
-                <span class="book-item"><em>The Cemetery of Forgotten Books</em> – Carlos Ruiz Zafón</span>
-                <span class="book-item"><em>The Age of Madness</em> – Joe Abercrombie</span>    
-                <span class="book-item"><em>Project Hail Mary</em> – Andy Weir</span>   
-                <span class="book-item"><em>The Death of Ivan Ilyich</em> – Leo Tolstoy</span>
-                <span class="book-item"><em>The Tartar Steppe</em> – Dino Buzzati</span>
-                <span class="book-item"><em>Death with Interruptions</em> – José Saramago</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/72526-el-cementerio-de-los-libros-olvidados" target="_blank" rel="noopener noreferrer">The Cemetery of Forgotten Books</a></em> – Carlos Ruiz Zafón</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/211497-the-age-of-madness" target="_blank" rel="noopener noreferrer">The Age of Madness</a></em> – Joe Abercrombie</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/54493401-project-hail-mary" target="_blank" rel="noopener noreferrer">Project Hail Mary</a></em> – Andy Weir</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/160374.The_Death_of_Ivan_Ilyich" target="_blank" rel="noopener noreferrer">The Death of Ivan Ilyich</a></em> – Leo Tolstoy</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/83017.The_Tartar_Steppe" target="_blank" rel="noopener noreferrer">The Tartar Steppe</a></em> – Dino Buzzati</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/3018539-death-with-interruptions" target="_blank" rel="noopener noreferrer">Death with Interruptions</a></em> – José Saramago</span>
             </div>
         </div>
 
         <div class="tier-row">
             <div class="tier-label tier-a">A</div>
             <div class="tier-content">
-                <span class="book-item"><em>Stormlight Archive</em> – Brandon Sanderson</span>
-                <span class="book-item"><em>Mistborn</em> – Brandon Sanderson</span>
-                <span class="book-item"><em>Harry Potter</em> – J.K. Rowling</span>
-                <span class="book-item"><em>The First Law</em> – Joe Abercrombie</span>
-                <span class="book-item"><em>The Three-Body Problem</em> – Cixin Liu</span>
-                <span class="book-item"><em>Lightbringer</em> – Brent Weeks</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/49075-the-stormlight-archive" target="_blank" rel="noopener noreferrer">Stormlight Archive</a></em> – Brandon Sanderson</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/40910-the-mistborn-saga" target="_blank" rel="noopener noreferrer">Mistborn</a></em> – Brandon Sanderson</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/45175-harry-potter" target="_blank" rel="noopener noreferrer">Harry Potter</a></em> – J.K. Rowling</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/43644-the-first-law" target="_blank" rel="noopener noreferrer">The First Law</a></em> – Joe Abercrombie</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/20518872-the-three-body-problem" target="_blank" rel="noopener noreferrer">The Three-Body Problem</a></em> – Cixin Liu</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/291662-lightbringer" target="_blank" rel="noopener noreferrer">Lightbringer</a></em> – Brent Weeks</span>
             </div>
         </div>
 
         <div class="tier-row">
             <div class="tier-label tier-b">B</div>
             <div class="tier-content">
-                <span class="book-item"><em>Wheel of Time</em> – Robert Jordan</span>
-                <span class="book-item"><em>The Devils</em> – Joe Abercrombie</span>
-                <span class="book-item"><em>Night Angel</em> – Brent Weeks</span>
-                <span class="book-item"><em>The Gambler and White Nights</em> – Fyodor Dostoevsky</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/41526-the-wheel-of-time" target="_blank" rel="noopener noreferrer">Wheel of Time</a></em> – Robert Jordan</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/233800039-the-devils" target="_blank" rel="noopener noreferrer">The Devils</a></em> – Joe Abercrombie</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/45765-night-angel" target="_blank" rel="noopener noreferrer">Night Angel</a></em> – Brent Weeks</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/12857.The_Gambler" target="_blank" rel="noopener noreferrer">The Gambler</a> and <a href="https://www.goodreads.com/book/show/1772910.White_Nights" target="_blank" rel="noopener noreferrer">White Nights</a></em> – Fyodor Dostoevsky</span>
             </div>
         </div>
         <div class="tier-row">
             <div class="tier-label tier-c">C</div>
             <div class="tier-content">
-                <span class="book-item"><em>Crime and Punishment</em> – Fyodor Dostoevsky</span>
-                <span class="book-item"><em>Malazan Book of the Fallen</em> – Steven Erikson</span>
-                <span class="book-item"><em>The Witcher</em> – Andrzej Sapkowski</span>
-                <span class="book-item"><em>The Broken Earth</em> – N.K. Jemisin</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/book/show/7144.Crime_and_Punishment" target="_blank" rel="noopener noreferrer">Crime and Punishment</a></em> – Fyodor Dostoevsky</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/43493-malazan-book-of-the-fallen" target="_blank" rel="noopener noreferrer">Malazan Book of the Fallen</a></em> – Steven Erikson</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/40911-the-witcher" target="_blank" rel="noopener noreferrer">The Witcher</a></em> – Andrzej Sapkowski</span>
+                <span class="book-item"><em><a href="https://www.goodreads.com/series/112296-the-broken-earth" target="_blank" rel="noopener noreferrer">The Broken Earth</a></em> – N.K. Jemisin</span>
             </div>
         </div>
 
@@ -192,40 +201,40 @@
         <div class="tier-row">
             <div class="tier-label tier-s">S</div>
             <div class="tier-content">
-                <span class="book-item"><em>Nine Sols</em></span>
-                <span class="book-item"><em>Sekiro</em></span>
-                <span class="book-item"><em>Grime</em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1809540/" target="_blank" rel="noopener noreferrer">Nine Sols</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/814380/" target="_blank" rel="noopener noreferrer">Sekiro</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1123050/" target="_blank" rel="noopener noreferrer">Grime</a></em></span>
             </div>
         </div>
 
         <div class="tier-row">
             <div class="tier-label tier-a">A</div>
             <div class="tier-content">
-                <span class="book-item"><em>Ender Lilies / Ender Magnolia</em></span>
-                <span class="book-item"><em>Hades</em></span>
-                <span class="book-item"><em>Monster Hunter: World</em></span>
-                <span class="book-item"><em>Civilization VI</em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1369630/" target="_blank" rel="noopener noreferrer">Ender Lilies</a> / <a href="https://store.steampowered.com/app/2725260/" target="_blank" rel="noopener noreferrer">Ender Magnolia</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1145360/" target="_blank" rel="noopener noreferrer">Hades</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/582010/" target="_blank" rel="noopener noreferrer">Monster Hunter: World</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/289070/" target="_blank" rel="noopener noreferrer">Civilization VI</a></em></span>
             </div>
         </div>
 
         <div class="tier-row">
             <div class="tier-label tier-b">B</div>
             <div class="tier-content">
-                <span class="book-item"><em>Kingdom Come: Deliverance</em></span>
-                <span class="book-item"><em>The Witcher 3: Wild Hunt</em></span>
-                <span class="book-item"><em>Blasphemous II</em></span>
-                <span class="book-item"><em>Cuphead</em></span>
-                <span class="book-item"><em>Celeste</em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/379430/" target="_blank" rel="noopener noreferrer">Kingdom Come: Deliverance</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/292030/" target="_blank" rel="noopener noreferrer">The Witcher 3: Wild Hunt</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/2114740/" target="_blank" rel="noopener noreferrer">Blasphemous II</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/268910/" target="_blank" rel="noopener noreferrer">Cuphead</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/504230/" target="_blank" rel="noopener noreferrer">Celeste</a></em></span>
             </div>
         </div>
         <div class="tier-row">
             <div class="tier-label tier-c">C</div>
             <div class="tier-content">
-                <span class="book-item"><em>Yakuza: Like a Dragon</em></span>
-                <span class="book-item"><em>Cyberpunk 2077</em></span>
-                <span class="book-item"><em>Prince of Persia: The Lost Crown</em></span>
-                <span class="book-item"><em>Elden Ring</em></span>
-                <span class="book-item"><em>Dragon Quest XI</em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1235140/" target="_blank" rel="noopener noreferrer">Yakuza: Like a Dragon</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1091500/" target="_blank" rel="noopener noreferrer">Cyberpunk 2077</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/2751000/" target="_blank" rel="noopener noreferrer">Prince of Persia: The Lost Crown</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1245620/" target="_blank" rel="noopener noreferrer">Elden Ring</a></em></span>
+                <span class="book-item"><em><a href="https://store.steampowered.com/app/1295510/" target="_blank" rel="noopener noreferrer">Dragon Quest XI</a></em></span>
             </div>
         </div>
         
