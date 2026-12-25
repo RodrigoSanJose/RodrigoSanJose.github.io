@@ -77,9 +77,9 @@
 			<div id="main">
     <section id="tierlists">
         <header class="major">
-            <h2>Tier Lists</h2>
+            <h2>Personal Favorites</h2>
         </header>
-        <p> Outside mathematics, I enjoy fiction, video games, and anime. Below are some of my personal favorites, loosely arranged into tiers (I enjoyed everything listed). I've also read a fair amount of political philosophy and economics. Some of my favorite non-political reads include <em><a href="https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman" target="_blank" rel="noopener noreferrer">Surely You're Joking, Mr. Feynman!</a></em>, <em><a href="https://www.goodreads.com/book/show/11468377-thinking-fast-and-slow" target="_blank" rel="noopener noreferrer">Thinking, Fast and Slow</a></em>, and <em><a href="https://www.goodreads.com/book/show/6629359-the-strangest-man" target="_blank" rel="noopener noreferrer">The Strangest Man</a></em>. I have also spent quite a bit of time playing <a href="https://www.leagueoflegends.com/en-us/" target="_blank" rel="noopener noreferrer">League of Legends</a> and <a href="https://hearthstone.blizzard.com/en-us" target="_blank" rel="noopener noreferrer">Hearthstone</a>, as well as tabletop <a href="https://magic.wizards.com/en" target="_blank" rel="noopener noreferrer">Magic: The Gathering</a>. </p>
+        <p>Outside mathematics, I enjoy fiction, video games, and anime. Here are some of my personal favorites, loosely ranked by how much I enjoyed them. I've also read a fair amount of political philosophy and economics. Some of my favorite non-political reads include <em><a href="https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman" target="_blank" rel="noopener noreferrer">Surely You're Joking, Mr. Feynman!</a></em>, <em><a href="https://www.goodreads.com/book/show/11468377-thinking-fast-and-slow" target="_blank" rel="noopener noreferrer">Thinking, Fast and Slow</a></em>, and <em><a href="https://www.goodreads.com/book/show/6629359-the-strangest-man" target="_blank" rel="noopener noreferrer">The Strangest Man</a></em>. I've spent quite a bit of time playing <a href="https://www.leagueoflegends.com/en-us/" target="_blank" rel="noopener noreferrer">League of Legends</a>, <a href="https://hearthstone.blizzard.com/en-us" target="_blank" rel="noopener noreferrer">Hearthstone</a>, and <a href="https://magic.wizards.com/en" target="_blank" rel="noopener noreferrer">Magic: The Gathering</a> (Arena and tabletop).</p>
 
         <style>
             /* DEFAULT (LIGHT MODE) STYLES */
@@ -92,22 +92,43 @@
                 overflow: hidden;
             }
             .tier-label {
-                width: 80px;
+                width: 9em;
+                flex-shrink: 0;
                 display: flex;
+                flex-direction: column;
                 align-items: center;
                 justify-content: center;
-                font-weight: bold;
-                font-size: 1.5em;
-                color: #ffffff; 
-                text-shadow: 1px 1px 3px rgba(0,0,0,0.5); 
-                flex-shrink: 0;
+                gap: 0.25em;
+                margin: 0;
+                padding: 0.6em;
+                text-align: center;
+                font-size: 0.9375em;
+                line-height: 1.2;
             }
-            /* Strata-matched Palette */
-            .tier-s { background-color: #49bf9d; } 
-            .tier-a { background-color: #459a96; } 
-            .tier-b { background-color: #586e75; } 
-            .tier-c { background-color: #404a52; } 
-            
+            .tier-grade {
+                font-size: 1.6em;
+                font-weight: bold;
+                line-height: 1;
+            }
+            #tierlists .tier-s-plus { background-color: #8adcc2; color: #102f2b; }
+            #tierlists .tier-s { background-color: #49bf9d; color: #102f2b; }
+            #tierlists .tier-a { background-color: #327b78; color: #fff; }
+            #tierlists .tier-b { background-color: #586e75; color: #fff; }
+            #tierlists .tier-c { background-color: #404a52; color: #fff; }
+
+            @media (max-width: 600px) {
+                .tier-row {
+                    flex-direction: column;
+                }
+                .tier-label {
+                    width: 100%;
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    gap: 0.75em;
+                    padding: 0.65em 1em;
+                }
+            }
+
             .tier-content {
                 padding: 15px;
                 display: flex;
@@ -145,7 +166,7 @@
 
         <h3 style="margin-top: 1em; margin-bottom: 1em;">Fiction</h3>
         <div class="tier-row">
-            <div class="tier-label tier-a">S+</div>
+            <h4 class="tier-label tier-s-plus"><span class="tier-grade">S+</span> All-time favorites</h4>
             <div class="tier-content">
 				<span class="book-item"><em><a href="https://www.goodreads.com/book/show/57401.Don_Quijote_de_la_Mancha" target="_blank" rel="noopener noreferrer">Don Quijote de la Mancha</a></em> – Miguel de Cervantes</span>
                 <span class="book-item"><em><a href="https://www.goodreads.com/book/show/7126.The_Count_of_Monte_Cristo" target="_blank" rel="noopener noreferrer">The Count of Monte Cristo</a></em> – Alexandre Dumas</span>
@@ -154,7 +175,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-s">S</div>
+            <h4 class="tier-label tier-s"><span class="tier-grade">S</span> Exceptional</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/72526-el-cementerio-de-los-libros-olvidados" target="_blank" rel="noopener noreferrer">The Cemetery of Forgotten Books</a></em> – Carlos Ruiz Zafón</span>
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/211497-the-age-of-madness" target="_blank" rel="noopener noreferrer">The Age of Madness</a></em> – Joe Abercrombie</span>
@@ -166,7 +187,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-a">A</div>
+            <h4 class="tier-label tier-a"><span class="tier-grade">A</span> Loved</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/49075-the-stormlight-archive" target="_blank" rel="noopener noreferrer">Stormlight Archive</a></em> – Brandon Sanderson</span>
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/40910-the-mistborn-saga" target="_blank" rel="noopener noreferrer">Mistborn</a></em> – Brandon Sanderson</span>
@@ -181,7 +202,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-b">B</div>
+            <h4 class="tier-label tier-b"><span class="tier-grade">B</span> Really enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/41526-the-wheel-of-time" target="_blank" rel="noopener noreferrer">Wheel of Time</a></em> – Robert Jordan</span>
                 <span class="book-item"><em><a href="https://www.goodreads.com/book/show/233800039-the-devils" target="_blank" rel="noopener noreferrer">The Devils</a></em> – Joe Abercrombie</span>
@@ -190,7 +211,7 @@
             </div>
         </div>
         <div class="tier-row">
-            <div class="tier-label tier-c">C</div>
+            <h4 class="tier-label tier-c"><span class="tier-grade">C</span> Enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.goodreads.com/book/show/7144.Crime_and_Punishment" target="_blank" rel="noopener noreferrer">Crime and Punishment</a></em> – Fyodor Dostoevsky</span>
                 <span class="book-item"><em><a href="https://www.goodreads.com/series/43493-malazan-book-of-the-fallen" target="_blank" rel="noopener noreferrer">Malazan Book of the Fallen</a></em> – Steven Erikson</span>
@@ -202,7 +223,7 @@
         <h3 style="margin-top: 1em; margin-bottom: 1em;">Video games</h3>
         
         <div class="tier-row">
-            <div class="tier-label tier-s">S</div>
+            <h4 class="tier-label tier-s"><span class="tier-grade">S</span> Exceptional</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/1809540/" target="_blank" rel="noopener noreferrer">Nine Sols</a></em></span>
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/814380/" target="_blank" rel="noopener noreferrer">Sekiro</a></em></span>
@@ -211,7 +232,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-a">A</div>
+            <h4 class="tier-label tier-a"><span class="tier-grade">A</span> Loved</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/1369630/" target="_blank" rel="noopener noreferrer">Ender Lilies</a> / <a href="https://store.steampowered.com/app/2725260/" target="_blank" rel="noopener noreferrer">Ender Magnolia</a></em></span>
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/1145360/" target="_blank" rel="noopener noreferrer">Hades</a></em></span>
@@ -221,7 +242,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-b">B</div>
+            <h4 class="tier-label tier-b"><span class="tier-grade">B</span> Really enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/379430/" target="_blank" rel="noopener noreferrer">Kingdom Come: Deliverance</a></em></span>
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/292030/" target="_blank" rel="noopener noreferrer">The Witcher 3: Wild Hunt</a></em></span>
@@ -231,7 +252,7 @@
             </div>
         </div>
         <div class="tier-row">
-            <div class="tier-label tier-c">C</div>
+            <h4 class="tier-label tier-c"><span class="tier-grade">C</span> Enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/1235140/" target="_blank" rel="noopener noreferrer">Yakuza: Like a Dragon</a></em></span>
                 <span class="book-item"><em><a href="https://store.steampowered.com/app/1091500/" target="_blank" rel="noopener noreferrer">Cyberpunk 2077</a></em></span>
@@ -244,7 +265,7 @@
         <h3 style="margin-top: 1em; margin-bottom: 1em;">Anime</h3>
         
         <div class="tier-row">
-            <div class="tier-label tier-s">S</div>
+            <h4 class="tier-label tier-s"><span class="tier-grade">S</span> Exceptional</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt0388629/" target="_blank" rel="noopener noreferrer">One Piece</a></em></span>
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt2560140/" target="_blank" rel="noopener noreferrer">Attack on Titan</a></em></span>
@@ -254,7 +275,7 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-a">A</div>
+            <h4 class="tier-label tier-a"><span class="tier-grade">A</span> Loved</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt5311514/" target="_blank" rel="noopener noreferrer">Your Name</a></em></span>
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt3895150/" target="_blank" rel="noopener noreferrer">Your Lie in April</a></em></span>
@@ -266,14 +287,14 @@
         </div>
 
         <div class="tier-row">
-            <div class="tier-label tier-b">B</div>
+            <h4 class="tier-label tier-b"><span class="tier-grade">B</span> Really enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt0088509/" target="_blank" rel="noopener noreferrer">Dragon Ball</a></em></span>
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt1355642/" target="_blank" rel="noopener noreferrer">Fullmetal Alchemist: Brotherhood</a></em></span>
             </div>
         </div>
         <div class="tier-row">
-            <div class="tier-label tier-c">C</div>
+            <h4 class="tier-label tier-c"><span class="tier-grade">C</span> Enjoyed</h4>
             <div class="tier-content">
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt4508902/" target="_blank" rel="noopener noreferrer">One Punch Man</a></em></span>
                 <span class="book-item"><em><a href="https://www.imdb.com/title/tt14205554/" target="_blank" rel="noopener noreferrer">K-Pop Demon Hunters</a></em></span>
